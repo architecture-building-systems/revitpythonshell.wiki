@@ -1,6 +1,4 @@
-# More control over the RibbonPanel
-
-This post explains how to exert more control over the items shown in the RibbonPanel by your RevitPythonShell scripts.
+This page explains how to exert more control over the items shown in the RibbonPanel by your RevitPythonShell scripts.
 
 The default behaviour of RevitPythonShell for external scripts is to group them into split buttons  and place the remaining scripts in stacks of up to three. External scripts that are assigned the same “Group” value are placed together in a split button - in the example below, the external scripts “Button five”, “Button six” and “Button seven” are all assigned the group value “Group 5-7”.
 
