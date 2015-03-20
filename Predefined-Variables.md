@@ -2,7 +2,7 @@
 
 In addition to the builtin variables you would expect in python, the RevitPythonShell adds some special variables to enable access to Autodesk Revit.
 
-Some of these variables can only be understood in the context of implementing `IExternalCommand.Execute` in the Revit API, so check there if you are not quite sure what to make of a specific variable.
+Some of these variables can only be understood in the context of implementing `IExternalCommand.Execute` in the Revit API, so check the [Revit Developers API Guide](http://help.autodesk.com/view/RVT/2015/ENU/?guid=GUID-C84BA0A2-2637-46B0-8BA7-3B0A982485A1) if you are not quite sure what to make of a specific variable.
 
 | Variable | Description |
 | -- | -- |
